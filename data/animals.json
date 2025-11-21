@@ -1,0 +1,24 @@
+{
+  "civilian": [
+    "cat","dog","elephant","fish","horse","cow","chicken","bee","lion","frog",
+    "pig","sheep","duck","parrot","rabbit","monkey","goat","penguin","shark","tiger",
+    "snake","owl","giraffe","kangaroo","whale",
+    "wolf","eagle","bear","camel","dolphin","bat","crocodile","peacock","ant","octopus",
+    "raven","falcon","spider","lobster","panda","zebra","flamingo","koala","turkey","swan",
+    "donkey","fox","owl","moose","bee",
+    "penguin","owl","wolf","rabbit","shark","lion","horse","dog","snake","dove",
+    "eagle","rat","goat","dragon","swan","cow","fox","crow","cat","bull",
+    "pig","butterfly","phoenix","chicken","dog"
+  ],
+  "impostor": [
+    "fur","leash","zoo","water","saddle","milk","egg","honey","roar","pond",
+    "mud","wool","quack","talk","carrot","banana","mountain","ice","ocean","stripes",
+    "slither","night","neck","pouch","blowhole",
+    "pack","freedom","hibernation","desert","smart","cave","swamp","feathers","colony","ink",
+    "ominous","speed","web","claws","bamboo","black and white","pink","eucalyptus","thanksgiving","grace",
+    "stubborn","clever","wisdom","antlers","sting",
+    "tuxedo","library","moon","magic","jaws","king","race","loyalty","temptation","peace",
+    "america","betrayal","scapegoat","myth","ugly duckling","sacred","sly","omen","nine lives","stock market",
+    "greed","transformation","rebirth","coward","man's best friend"
+  ]
+}

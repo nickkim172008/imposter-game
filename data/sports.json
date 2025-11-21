@@ -1,0 +1,24 @@
+{
+  "civilian": [
+    "basketball","goalkeeper","racket","baseball","stadium","hockey puck","swimming pool","helmet","golf","boxing gloves",
+    "volleyball","diamond","cleats","basketball court","bowling pins","serve","marathon","archery","snowboarding","surfboard",
+    "rugby","ping pong paddle","bike","karate","lacrosse stick",
+    "penalty kick","basketball","tie-breaker","Wimbledon","extra innings","Super Bowl","knockout","strikeout","stadium","face-off",
+    "bracket","ace","World Cup","relay baton","wicket","round","three-pointer","corner kick","curveball","overtime",
+    "conversion","birdie","false start","relay race","deuce",
+    "Miracle on Ice","basketball","Hand of God","boxing","Olympics","basketball court","Invincibles","torch relay","Curse of the Bambino","boxing ring",
+    "Green Jacket","Golden Slam","Original Six","rugby","soccer","Bolt record","Flu Game","Helmet Catch","Battle of the Sexes","Black Power Salute",
+    "Bodyline","baseball","hockey arena","basketball","Zidane headbutt"
+  ],
+  "impostor": [
+    "hoop","soccer","tennis","diamond","football","ice","laps","rugby","tee","boxing",
+    "spike","baseball","soccer","backboard","bowling","tennis","race","target","snow","surfing",
+    "scrum","table tennis","cycling","dojo","lacrosse",
+    "soccer","three-pointer","tennis","tournament","baseball","halftime show","boxing","baseball","World Cup","hockey",
+    "March Madness","tennis","red card","track","cricket","boxing","basketball","soccer","pitcher","hockey",
+    "rugby","golf","track","swimming","tennis",
+    "hockey","Dream Team","soccer","Thrilla in Manila","Black Power Salute","Flu Game","soccer","Olympics","baseball","Rumble in the Jungle",
+    "golf","tennis","hockey","Haka","Zidane headbutt","track","basketball","football","tennis","Olympics",
+    "cricket","Field of Dreams","Gretzky trade","Malice at the Palace","soccer"
+  ]
+}

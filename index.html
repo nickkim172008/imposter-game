@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+    <section id="title">
+        <div>
+            <h2>Imposter Game</h2>
+            <br>
+            <button id="begin">Play</button>
+        </div>
+    </section>
+
+    <section id="names">
+    
+        <label for="playerName">Enter your name:</label>
+        <input type="text" id="playerName">
+        <button id="minus">-</button>
+        <br>      
+        <h2>Players: </h2>
+        <ul id="playerList"></ul>
+
+        <label>
+        <input type="checkbox" class="cat" value="sports" data-src="data/sports.json">
+        Sports
+        </label>
+
+        <label>
+        <input type="checkbox" class="cat" value="animals" data-src="data/animals.json">
+        Animals
+        </label>
+
+        <label>
+        <input type="checkbox" class="cat" value="food_drinks" data-src="data/food_drink.json">
+        Food & Drinks
+        </label>
+        
+        <button id="startGame">Start Game</button>
+        
+    </section>
+
+
+    <section id="pass_around">
+        <h3>Reveal for Crewmate or Imposter</h>
+        
+    </section>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</body>
+</html>
